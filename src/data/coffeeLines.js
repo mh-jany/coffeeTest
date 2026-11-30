@@ -10,7 +10,7 @@ export const COFFEE_SLIDES = [
     title: 'قهوه خودت رو بساز!',
     subtitle:
       'از انتخاب دانه و درجه رُست تا نوع آسیاب؛ قهوه‌ای دقیقاً متناسب با ذائقه و لحظه‌های خودت.',
-    image: '${import.meta.env.BASE_URL}/images/hero-beans.jpg',
+    image: `${import.meta.env.BASE_URL}images/hero-beans.jpg`,
     imagePosition: 'object-center',
     accentColor: '#C89B6E',
     ctaLabel: 'شروع ساخت قهوه',
@@ -24,7 +24,7 @@ export const COFFEE_SLIDES = [
     title: 'اسپرسو رُست مدیوم-دارک',
     subtitle:
       'کرمای غلیظ و مخملی با نت‌های شکلات تلخ، فندق برشته و کارامل سوخته؛ مناسب دستگاه اسپرسو و موکاپات.',
-    image: '${import.meta.env.BASE_URL}/images/espresso-line.jpg',
+    image: `${import.meta.env.BASE_URL}images/espresso-line.jpg`,
     imagePosition: 'object-center',
     gradientOverlay:
       'radial-gradient(circle at 30% 25%, rgba(200, 130, 62, 0.28), transparent 60%)',
@@ -59,7 +59,7 @@ export const COFFEE_SLIDES = [
     title: 'کُلد برو ۱۸ ساعته',
     subtitle:
       'عصاره‌گیری سرد و آهسته برای طعمی فوق‌العاده نرم، کم‌اسیدیته و کاراملی؛ آماده سرو با یخ.',
-    image: '${import.meta.env.BASE_URL}/images/coldbrew-line.jpg',
+    image: `${import.meta.env.BASE_URL}images/coldbrew-line.jpg`,
     imagePosition: 'object-center',
     accentColor: '#C89B6E',
     price: 360000,
